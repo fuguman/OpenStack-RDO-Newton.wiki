@@ -70,7 +70,7 @@ IPV6_PRIVACY=no
 
 ###OSのインストールとアップデート
 - CentOS 7.xを最小インストールして、アップデートを行っておきます。
-- インストール時は、"http://www.kakiro-web.com/memo/centos-install.html"を参考にしてください。
+- [CentOS7のインストール作業参考手順](http://www.kakiro-web.com/memo/centos-install.html)
 - インストーラーの起動画面が起動したら、「tabキー」を押し、kernelコマンド行の末尾に”biosdevname=0 net.ifnames=0"を設定すること。
 - ストレージの選択のパーティション構成を「自動のパーティション構成」を選択せず、パーティション構成を行いたいを選択し、「/」配下に多くの割当を行うこと。
 
